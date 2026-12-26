@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compbound"
+version = "0.1.0"
+description = "Bound the output difference between a PyTorch model and its torch.compile version"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "Hari Krishna Kancharla" }]
+dependencies = ["torch==2.9.1", "numpy==2.5.5"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+    "transformers==4.57.6",
+    "timm==1.0.32",
+    "torchvision==0.24.1",
+    "huggingface_hub==0.36.2",
+    "pillow==13.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

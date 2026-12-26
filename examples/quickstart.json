@@ -1,0 +1,10 @@
+{
+  "model": "facebook/detr-resnet-50",
+  "revision": "7462bb528223ae4a978acaef24e2addca6252ec9",
+  "photo": "huggingface/cats-image",
+  "photo_revision": "4613f5f1d3642cc2d56ffdf1b58c9d0f912cdc1f",
+  "eps": [0.001, 0.01, 0.1],
+  "samples": 200,
+  "seed": 0,
+  "bound": {"relu_clamp": true}
+}
